@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13580484.7314,
     "geometry_y": 4495545.961400002
+  },
+  {
+    "F_OUTAGE_ID": "421728",
+    "OUTAGE_EXTENT": "CUSTOMER",
+    "OUTAGE_DEVICE_ID": "599999845939",
+    "OUTAGE_CIRCUIT_ID": 22801121,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 37.78946,
+    "OUTAGE_LONGITUDE": -122.4078,
+    "CITY": "San Francisco",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1796341111000,
+    "OUTAGE_START_TEXT": "2026-12-03T23:38:31Z",
+    "LAST_UPDATE": 1796341112000,
+    "LAST_UPDATE_TEXT": "2026-12-03T23:38:32Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": "1116371100",
+    "fts_flag": "N",
+    "geometry_x": -13626373.9651,
+    "geometry_y": 4549726.117700003
   }
 ]
