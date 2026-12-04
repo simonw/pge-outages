@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13653474.6952,
     "geometry_y": 4645281.935400002
+  },
+  {
+    "F_OUTAGE_ID": "422497",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "182661105-2101605619",
+    "OUTAGE_CIRCUIT_ID": 182661105,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 312,
+    "OUTAGE_LATITUDE": 35.75286,
+    "OUTAGE_LONGITUDE": -120.69631,
+    "CITY": "San Miguel",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1796425800000,
+    "OUTAGE_START_TEXT": "2026-12-04T23:10:00Z",
+    "LAST_UPDATE": 1796426199000,
+    "LAST_UPDATE_TEXT": "2026-12-04T23:16:39Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13435851.7698,
+    "geometry_y": 4266668.358400002
   }
 ]
