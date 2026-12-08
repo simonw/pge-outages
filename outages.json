@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "F_OUTAGE_ID": "424318",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "182541103-2100601369",
+    "OUTAGE_CIRCUIT_ID": 182541103,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 15,
+    "OUTAGE_LATITUDE": 35.45584,
+    "OUTAGE_LONGITUDE": -120.71507,
+    "CITY": "Atascadero",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1796687993000,
+    "OUTAGE_START_TEXT": "2026-12-07T23:59:53Z",
+    "LAST_UPDATE": 1796690653000,
+    "LAST_UPDATE_TEXT": "2026-12-08T00:44:13Z",
+    "CURRENT_ETOR": 1796707800000,
+    "CURRENT_ETOR_TEXT": "2026-12-08T05:30:00Z",
+    "AUTO_ETOR": 1796707800000,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13437940.1235,
+    "geometry_y": 4226001.827200003
+  }
+]
