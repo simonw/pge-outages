@@ -52,32 +52,5 @@
     "fts_flag": "N",
     "geometry_x": -13459445.935899999,
     "geometry_y": 4742368.178900003
-  },
-  {
-    "F_OUTAGE_ID": "424940",
-    "OUTAGE_EXTENT": "DEVICE",
-    "OUTAGE_DEVICE_ID": "014472111-2100480511",
-    "OUTAGE_CIRCUIT_ID": 14472111,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "Awaiting Crew",
-    "OUTAGE_CAUSE": "Awaiting Investigation",
-    "EST_CUSTOMERS": 389,
-    "OUTAGE_LATITUDE": 37.53801,
-    "OUTAGE_LONGITUDE": -122.05941,
-    "CITY": "Newark",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1796754180000,
-    "OUTAGE_START_TEXT": "2026-12-08T18:23:00Z",
-    "LAST_UPDATE": 1796756878000,
-    "LAST_UPDATE_TEXT": "2026-12-08T19:07:58Z",
-    "CURRENT_ETOR": 1796777100000,
-    "CURRENT_ETOR_TEXT": "2026-12-09T00:45:00Z",
-    "AUTO_ETOR": 1796777100000,
-    "SPID": null,
-    "fts_flag": "N",
-    "geometry_x": -13587591.3677,
-    "geometry_y": 4514366.130099997
   }
 ]
