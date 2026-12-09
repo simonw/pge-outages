@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "F_OUTAGE_ID": "425919",
+    "OUTAGE_EXTENT": "CUSTOMER",
+    "OUTAGE_DEVICE_ID": "220803562930",
+    "OUTAGE_CIRCUIT_ID": 103241102,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "OUTAGE_CAUSE": "PATROLLING",
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 39.39423,
+    "OUTAGE_LONGITUDE": -121.7165,
+    "CITY": "Gridley",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1796853054000,
+    "OUTAGE_START_TEXT": "2026-12-09T21:50:54Z",
+    "LAST_UPDATE": 1796853201000,
+    "LAST_UPDATE_TEXT": "2026-12-09T21:53:21Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": "775708305",
+    "fts_flag": "N",
+    "geometry_x": -13549418.8011,
+    "geometry_y": 4778299.993199997
+  }
+]
