@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13495353.150899999,
     "geometry_y": 4346386.930399999
+  },
+  {
+    "F_OUTAGE_ID": "428095",
+    "OUTAGE_EXTENT": "SERVICE TRANSFORMER",
+    "OUTAGE_DEVICE_ID": "513719745942",
+    "OUTAGE_CIRCUIT_ID": 182681101,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 34.74459,
+    "OUTAGE_LONGITUDE": -120.09194,
+    "CITY": "Los Olivos",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1797186405000,
+    "OUTAGE_START_TEXT": "2026-12-13T18:26:45Z",
+    "LAST_UPDATE": 1797186411000,
+    "LAST_UPDATE_TEXT": "2026-12-13T18:26:51Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13368573.6092,
+    "geometry_y": 4129225.8879999965
   }
 ]
