@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "F_OUTAGE_ID": "428944",
+    "OUTAGE_EXTENT": "CUSTOMER",
+    "OUTAGE_DEVICE_ID": "516598973003",
+    "OUTAGE_CIRCUIT_ID": 253491114,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 35.49982,
+    "OUTAGE_LONGITUDE": -119.14361,
+    "CITY": "Bakersfield",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1797288924000,
+    "OUTAGE_START_TEXT": "2026-12-14T22:55:24Z",
+    "LAST_UPDATE": 1797288927000,
+    "LAST_UPDATE_TEXT": "2026-12-14T22:55:27Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": "3105931308",
+    "fts_flag": "N",
+    "geometry_x": -13263005.9965,
+    "geometry_y": 4232013.849799998
+  }
+]
