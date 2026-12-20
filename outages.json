@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "F_OUTAGE_ID": "433283",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "063801105-2100992268",
+    "OUTAGE_CIRCUIT_ID": 63801105,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": "STORM",
+    "EST_CUSTOMERS": 9,
+    "OUTAGE_LATITUDE": 38.30484,
+    "OUTAGE_LONGITUDE": -122.12337,
+    "CITY": "Fairfield",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1797804367000,
+    "OUTAGE_START_TEXT": "2026-12-20T22:06:07Z",
+    "LAST_UPDATE": 1797804377000,
+    "LAST_UPDATE_TEXT": "2026-12-20T22:06:17Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13594711.362399999,
+    "geometry_y": 4622579.437600002
+  }
+]
