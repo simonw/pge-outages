@@ -79,5 +79,32 @@
     "fts_flag": "N",
     "geometry_x": -13251375.3361,
     "geometry_y": 4209865.7228000015
+  },
+  {
+    "F_OUTAGE_ID": "434751",
+    "OUTAGE_EXTENT": "SERVICE TRANSFORMER",
+    "OUTAGE_DEVICE_ID": "100000018372",
+    "OUTAGE_CIRCUIT_ID": 253142101,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 34.88701,
+    "OUTAGE_LONGITUDE": -119.50027,
+    "CITY": "Maricopa",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1797907471000,
+    "OUTAGE_START_TEXT": "2026-12-22T02:44:31Z",
+    "LAST_UPDATE": 1797907474000,
+    "LAST_UPDATE_TEXT": "2026-12-22T02:44:34Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13302709.2061,
+    "geometry_y": 4148536.836099997
   }
 ]
