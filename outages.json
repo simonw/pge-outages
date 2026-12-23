@@ -25,32 +25,5 @@
     "fts_flag": "N",
     "geometry_x": -13809923.1075,
     "geometry_y": 5055866.0207
-  },
-  {
-    "F_OUTAGE_ID": "435500",
-    "OUTAGE_EXTENT": "DEVICE",
-    "OUTAGE_DEVICE_ID": "043311102-2101690806",
-    "OUTAGE_CIRCUIT_ID": 43311102,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "OUTAGE_CAUSE": "EMERG REPAIRS",
-    "EST_CUSTOMERS": 509,
-    "OUTAGE_LATITUDE": 38.93004,
-    "OUTAGE_LONGITUDE": -122.74277,
-    "CITY": "Kelseyville",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1798012523000,
-    "OUTAGE_START_TEXT": "2026-12-23T07:55:23Z",
-    "LAST_UPDATE": 1798016995000,
-    "LAST_UPDATE_TEXT": "2026-12-23T09:09:55Z",
-    "CURRENT_ETOR": null,
-    "CURRENT_ETOR_TEXT": null,
-    "AUTO_ETOR": null,
-    "SPID": null,
-    "fts_flag": "N",
-    "geometry_x": -13663662.655000001,
-    "geometry_y": 4711655.351400003
   }
 ]
