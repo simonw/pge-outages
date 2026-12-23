@@ -25,32 +25,5 @@
     "fts_flag": "N",
     "geometry_x": -13809923.1075,
     "geometry_y": 5055866.0207
-  },
-  {
-    "F_OUTAGE_ID": "435331",
-    "OUTAGE_EXTENT": "DEVICE",
-    "OUTAGE_DEVICE_ID": "042021110-2101120731",
-    "OUTAGE_CIRCUIT_ID": 42021110,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "OUTAGE_CAUSE": null,
-    "EST_CUSTOMERS": 0,
-    "OUTAGE_LATITUDE": 38.29615,
-    "OUTAGE_LONGITUDE": -122.28843,
-    "CITY": "Napa",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1797985380000,
-    "OUTAGE_START_TEXT": "2026-12-23T00:23:00Z",
-    "LAST_UPDATE": 1798000535000,
-    "LAST_UPDATE_TEXT": "2026-12-23T04:35:35Z",
-    "CURRENT_ETOR": null,
-    "CURRENT_ETOR_TEXT": null,
-    "AUTO_ETOR": null,
-    "SPID": null,
-    "fts_flag": "N",
-    "geometry_x": -13613085.7575,
-    "geometry_y": 4621346.7641
   }
 ]
