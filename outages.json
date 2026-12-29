@@ -25,32 +25,5 @@
     "fts_flag": "N",
     "geometry_x": -13246471.7125,
     "geometry_y": 4183312.234700002
-  },
-  {
-    "F_OUTAGE_ID": "439581",
-    "OUTAGE_EXTENT": "CUSTOMER",
-    "OUTAGE_DEVICE_ID": "100000121673",
-    "OUTAGE_CIRCUIT_ID": 254072112,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "OUTAGE_CAUSE": null,
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_LATITUDE": 35.28778,
-    "OUTAGE_LONGITUDE": -119.08474,
-    "CITY": "Bakersfield",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1798506535000,
-    "OUTAGE_START_TEXT": "2026-12-29T01:08:55Z",
-    "LAST_UPDATE": 1798506539000,
-    "LAST_UPDATE_TEXT": "2026-12-29T01:08:59Z",
-    "CURRENT_ETOR": 1798533000000,
-    "CURRENT_ETOR_TEXT": "2026-12-29T08:30:00Z",
-    "AUTO_ETOR": 1798533000000,
-    "SPID": "2553228203",
-    "fts_flag": "N",
-    "geometry_x": -13256452.618,
-    "geometry_y": 4203058.3939
   }
 ]
