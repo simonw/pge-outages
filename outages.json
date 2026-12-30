@@ -52,5 +52,32 @@
     "fts_flag": "N",
     "geometry_x": -13787445.4759,
     "geometry_y": 5061929.294
+  },
+  {
+    "F_OUTAGE_ID": "444237",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "162881108-2100038360",
+    "OUTAGE_CIRCUIT_ID": 162881108,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 76,
+    "OUTAGE_LATITUDE": 37.76906,
+    "OUTAGE_LONGITUDE": -121.41474,
+    "CITY": "Tracy",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798617654000,
+    "OUTAGE_START_TEXT": "2026-12-30T08:00:54Z",
+    "LAST_UPDATE": 1798624721000,
+    "LAST_UPDATE_TEXT": "2026-12-30T09:58:41Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13515827.0316,
+    "geometry_y": 4546852.9089
   }
 ]
