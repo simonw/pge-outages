@@ -79,32 +79,5 @@
     "fts_flag": "N",
     "geometry_x": -13592374.7662,
     "geometry_y": 4527570.805100001
-  },
-  {
-    "F_OUTAGE_ID": "444855",
-    "OUTAGE_EXTENT": "DEVICE",
-    "OUTAGE_DEVICE_ID": "083242106-2100551626",
-    "OUTAGE_CIRCUIT_ID": 83242106,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "OUTAGE_CAUSE": "Awaiting Investigation",
-    "EST_CUSTOMERS": 273,
-    "OUTAGE_LATITUDE": 37.10778,
-    "OUTAGE_LONGITUDE": -121.60094,
-    "CITY": "San Martin",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1798637516000,
-    "OUTAGE_START_TEXT": "2026-12-30T13:31:56Z",
-    "LAST_UPDATE": 1798667026000,
-    "LAST_UPDATE_TEXT": "2026-12-30T21:43:46Z",
-    "CURRENT_ETOR": null,
-    "CURRENT_ETOR_TEXT": null,
-    "AUTO_ETOR": null,
-    "SPID": null,
-    "fts_flag": "N",
-    "geometry_x": -13536554.720800001,
-    "geometry_y": 4454140.5961000025
   }
 ]
