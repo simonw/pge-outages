@@ -52,32 +52,5 @@
     "fts_flag": "N",
     "geometry_x": -13502944.0269,
     "geometry_y": 4551175.699000001
-  },
-  {
-    "F_OUTAGE_ID": "442634",
-    "OUTAGE_EXTENT": "DEVICE",
-    "OUTAGE_DEVICE_ID": "182852202-2100605996",
-    "OUTAGE_CIRCUIT_ID": 182852202,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "T-Man On Site",
-    "OUTAGE_CAUSE": "STORM",
-    "EST_CUSTOMERS": 106,
-    "OUTAGE_LATITUDE": 36.59,
-    "OUTAGE_LONGITUDE": -121.9115,
-    "CITY": "Monterey",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1798605365000,
-    "OUTAGE_START_TEXT": "2026-12-30T04:36:05Z",
-    "LAST_UPDATE": 1798607448000,
-    "LAST_UPDATE_TEXT": "2026-12-30T05:10:48Z",
-    "CURRENT_ETOR": null,
-    "CURRENT_ETOR_TEXT": null,
-    "AUTO_ETOR": null,
-    "SPID": null,
-    "fts_flag": "N",
-    "geometry_x": -13571126.1018,
-    "geometry_y": 4382111.1206
   }
 ]
