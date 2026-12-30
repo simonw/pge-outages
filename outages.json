@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13808915.6661,
     "geometry_y": 4932122.6919
+  },
+  {
+    "F_OUTAGE_ID": "440678",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "014652107-2101791187",
+    "OUTAGE_CIRCUIT_ID": 14652107,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "OUTAGE_CAUSE": "TREE CONTACT",
+    "EST_CUSTOMERS": 0,
+    "OUTAGE_LATITUDE": 37.98984,
+    "OUTAGE_LONGITUDE": -122.09472,
+    "CITY": "Martinez",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798587900000,
+    "OUTAGE_START_TEXT": "2026-12-29T23:45:00Z",
+    "LAST_UPDATE": 1798591587000,
+    "LAST_UPDATE_TEXT": "2026-12-30T00:46:27Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13591522.058899999,
+    "geometry_y": 4577990.645000003
   }
 ]
