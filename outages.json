@@ -79,32 +79,5 @@
     "fts_flag": "N",
     "geometry_x": -13592374.7662,
     "geometry_y": 4527570.805100001
-  },
-  {
-    "F_OUTAGE_ID": "444909",
-    "OUTAGE_EXTENT": "DEVICE",
-    "OUTAGE_DEVICE_ID": "083242106-2100650603",
-    "OUTAGE_CIRCUIT_ID": 83242106,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "OUTAGE_CAUSE": "STORM",
-    "EST_CUSTOMERS": 6,
-    "OUTAGE_LATITUDE": 37.12399,
-    "OUTAGE_LONGITUDE": -121.62679,
-    "CITY": "Morgan Hill",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1798638608000,
-    "OUTAGE_START_TEXT": "2026-12-30T13:50:08Z",
-    "LAST_UPDATE": 1798638775000,
-    "LAST_UPDATE_TEXT": "2026-12-30T13:52:55Z",
-    "CURRENT_ETOR": null,
-    "CURRENT_ETOR_TEXT": null,
-    "AUTO_ETOR": null,
-    "SPID": null,
-    "fts_flag": "N",
-    "geometry_x": -13539432.329599999,
-    "geometry_y": 4456403.514600001
   }
 ]
