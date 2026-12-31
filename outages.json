@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13642967.248399999,
     "geometry_y": 4575995.018600002
+  },
+  {
+    "F_OUTAGE_ID": "443589",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "014722106-2100505907",
+    "OUTAGE_CIRCUIT_ID": 14722106,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting Crew",
+    "OUTAGE_CAUSE": "DAMGE UG CABLE",
+    "EST_CUSTOMERS": 0,
+    "OUTAGE_LATITUDE": 37.48091,
+    "OUTAGE_LONGITUDE": -121.93243,
+    "CITY": "Fremont",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798611120000,
+    "OUTAGE_START_TEXT": "2026-12-30T06:12:00Z",
+    "LAST_UPDATE": 1798729217000,
+    "LAST_UPDATE_TEXT": "2026-12-31T15:00:17Z",
+    "CURRENT_ETOR": 1798747200000,
+    "CURRENT_ETOR_TEXT": "2026-12-31T20:00:00Z",
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13573456.0188,
+    "geometry_y": 4506353.119199999
   }
 ]
