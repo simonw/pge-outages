@@ -79,5 +79,32 @@
     "fts_flag": "N",
     "geometry_x": -13501405.5916,
     "geometry_y": 4357268.763499998
+  },
+  {
+    "F_OUTAGE_ID": "447890",
+    "OUTAGE_EXTENT": "SERVICE TRANSFORMER",
+    "OUTAGE_DEVICE_ID": "411562946863",
+    "OUTAGE_CIRCUIT_ID": 182222103,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": "STORM",
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 36.58595,
+    "OUTAGE_LONGITUDE": -121.87523,
+    "CITY": "Monterey",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798679520000,
+    "OUTAGE_START_TEXT": "2026-12-31T01:12:00Z",
+    "LAST_UPDATE": 1798679523000,
+    "LAST_UPDATE_TEXT": "2026-12-31T01:12:03Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13567088.5439,
+    "geometry_y": 4381549.630999997
   }
 ]
