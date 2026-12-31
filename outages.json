@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13642967.248399999,
     "geometry_y": 4575995.018600002
+  },
+  {
+    "F_OUTAGE_ID": "448516",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "083182102-2100631827",
+    "OUTAGE_CIRCUIT_ID": 83182102,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Awaiting T-Man",
+    "OUTAGE_CAUSE": "STORM",
+    "EST_CUSTOMERS": 418,
+    "OUTAGE_LATITUDE": 37.02547,
+    "OUTAGE_LONGITUDE": -121.57808,
+    "CITY": "Gilroy",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798711876000,
+    "OUTAGE_START_TEXT": "2026-12-31T10:11:16Z",
+    "LAST_UPDATE": 1798712631000,
+    "LAST_UPDATE_TEXT": "2026-12-31T10:23:51Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13534009.9572,
+    "geometry_y": 4442657.571699999
   }
 ]
