@@ -25,32 +25,5 @@
     "fts_flag": "N",
     "geometry_x": -13642967.248399999,
     "geometry_y": 4575995.018600002
-  },
-  {
-    "F_OUTAGE_ID": "447723",
-    "OUTAGE_EXTENT": "SERVICE TRANSFORMER",
-    "OUTAGE_DEVICE_ID": "413279440017",
-    "OUTAGE_CIRCUIT_ID": 182052101,
-    "CREW_ETA": null,
-    "CREW_CURRENT_STATUS": "Awaiting T-Man",
-    "OUTAGE_CAUSE": "STORM",
-    "EST_CUSTOMERS": 1,
-    "OUTAGE_LATITUDE": 36.41061,
-    "OUTAGE_LONGITUDE": -121.28519,
-    "CITY": "Soledad",
-    "COUNTY": null,
-    "ZIP": null,
-    "DEVICE_COUNT": 0,
-    "OUTAGE_START": 1798675557000,
-    "OUTAGE_START_TEXT": "2026-12-31T00:05:57Z",
-    "LAST_UPDATE": 1798697161000,
-    "LAST_UPDATE_TEXT": "2026-12-31T06:06:01Z",
-    "CURRENT_ETOR": null,
-    "CURRENT_ETOR_TEXT": null,
-    "AUTO_ETOR": null,
-    "SPID": null,
-    "fts_flag": "N",
-    "geometry_x": -13501405.5916,
-    "geometry_y": 4357268.763499998
   }
 ]
