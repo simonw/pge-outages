@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13320776.3594,
     "geometry_y": 4384640.268799998
+  },
+  {
+    "F_OUTAGE_ID": "450565",
+    "OUTAGE_EXTENT": "SERVICE TRANSFORMER",
+    "OUTAGE_DEVICE_ID": "315345556287",
+    "OUTAGE_CIRCUIT_ID": 13432207,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "T-Man Enroute",
+    "OUTAGE_CAUSE": null,
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 38.03487,
+    "OUTAGE_LONGITUDE": -122.11722,
+    "CITY": "Martinez",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798838261000,
+    "OUTAGE_START_TEXT": "2027-01-01T21:17:41Z",
+    "LAST_UPDATE": 1798838264000,
+    "LAST_UPDATE_TEXT": "2027-01-01T21:17:44Z",
+    "CURRENT_ETOR": null,
+    "CURRENT_ETOR_TEXT": null,
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13594026.747499999,
+    "geometry_y": 4584352.946199998
   }
 ]
