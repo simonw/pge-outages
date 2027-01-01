@@ -52,5 +52,32 @@
     "fts_flag": "N",
     "geometry_x": -13573832.2787,
     "geometry_y": 4383801.312899999
+  },
+  {
+    "F_OUTAGE_ID": "449474",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "083182107-2100546265",
+    "OUTAGE_CIRCUIT_ID": 83182107,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "Crew On Site",
+    "OUTAGE_CAUSE": "TREE CONTACT",
+    "EST_CUSTOMERS": 1,
+    "OUTAGE_LATITUDE": 37.01365,
+    "OUTAGE_LONGITUDE": -121.63357,
+    "CITY": "Gilroy",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798662840000,
+    "OUTAGE_START_TEXT": "2026-12-30T20:34:00Z",
+    "LAST_UPDATE": 1798763293000,
+    "LAST_UPDATE_TEXT": "2027-01-01T00:28:13Z",
+    "CURRENT_ETOR": 1798786800000,
+    "CURRENT_ETOR_TEXT": "2027-01-01T07:00:00Z",
+    "AUTO_ETOR": null,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13540187.0758,
+    "geometry_y": 4441009.592
   }
 ]
