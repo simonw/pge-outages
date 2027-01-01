@@ -25,5 +25,32 @@
     "fts_flag": "N",
     "geometry_x": -13320776.3594,
     "geometry_y": 4384640.268799998
+  },
+  {
+    "F_OUTAGE_ID": "450250",
+    "OUTAGE_EXTENT": "DEVICE",
+    "OUTAGE_DEVICE_ID": "253372104-2100046737",
+    "OUTAGE_CIRCUIT_ID": 253372104,
+    "CREW_ETA": null,
+    "CREW_CURRENT_STATUS": "T-Man On Site",
+    "OUTAGE_CAUSE": "TREE CONTACT",
+    "EST_CUSTOMERS": 82,
+    "OUTAGE_LATITUDE": 35.34207,
+    "OUTAGE_LONGITUDE": -118.99346,
+    "CITY": "Bakersfield",
+    "COUNTY": null,
+    "ZIP": null,
+    "DEVICE_COUNT": 0,
+    "OUTAGE_START": 1798822336000,
+    "OUTAGE_START_TEXT": "2027-01-01T16:52:16Z",
+    "LAST_UPDATE": 1798828135000,
+    "LAST_UPDATE_TEXT": "2027-01-01T18:28:55Z",
+    "CURRENT_ETOR": 1798846200000,
+    "CURRENT_ETOR_TEXT": "2027-01-01T23:30:00Z",
+    "AUTO_ETOR": 1798846200000,
+    "SPID": null,
+    "fts_flag": "N",
+    "geometry_x": -13246291.3749,
+    "geometry_y": 4210464.805200003
   }
 ]
